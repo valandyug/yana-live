@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YANA – You Are Not Alone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <div class="floating-thoughts">
+      <span>overthinking...</span>
+      <span>heartbreak…</span>
+      <span>future worries…</span>
+      <span>lonely nights…</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="brand">
+        <div class="yana-logo-orb">
+          <span class="logo-y">Y</span>
+        </div>
+        <div>
+          <h1>YANA</h1>
+          <p class="tagline">You Are Not Alone.</p>
+        </div>
+      </div>
+
+      <h2 class="hero-title">Breathe… I’m here with you.</h2>
+      <p class="hero-subtitle">
+        An emotional AI companion that listens, understands and gently calms your mind.
+      </p>
+
+      <div class="hero-actions">
+        <button class="primary-btn" onclick="scrollToSection('chat-section')">
+          💬 Talk to YANA
+        </button>
+        <button class="ghost-btn" onclick="scrollToSection('avatar-section')">
+          🌙 Meet LIA & RAY
+        </button>
+      </div>
+
+      <div class="hero-footer-text">
+        Late-night overthinking, heartbreak, future stress – YANA holds space for all of it.
+      </div>
+    </div>
+
+    <div class="mood-orb-wrapper">
+      <div class="mood-orb">
+        <div class="mood-orb-inner"></div>
+      </div>
+      <p class="mood-label">Your current vibe</p>
+      <p class="mood-note">Frontend demo – will react to your feelings later ✨</p>
+    </div>
+  </section>
+
+  <!-- ================= CHAT SECTION ================= -->
+  <section id="chat-section" class="chat-section">
+    <div class="section-header">
+      <h2>Talk to YANA</h2>
+      <p>Type anything. For now, this is a static demo UI (no backend yet).</p>
+    </div>
+
+    <div class="chat-layout">
+      <div class="chat-left">
+        <div class="mode-tabs">
+          <button class="mode-tab active">🌧 I feel heavy</button>
+          <button class="mode-tab">💔 Heart stuff</button>
+          <button class="mode-tab">🌫 Future worry</button>
+        </div>
+
+        <div class="chat-window">
+          <div class="chat-message yana-msg">
+            <span class="badge">YANA</span>
+            <p>Hey, I’m here. You don’t have to hide anything with me 💜</p>
+          </div>
+
+          <div class="chat-message user-msg">
+            <span class="badge">You</span>
+            <p>I keep overthinking everything… future, love, career, all together.</p>
+          </div>
+
+          <div class="chat-message yana-msg">
+            <span class="badge">YANA</span>
+            <p>
+              Your mind is tired, not broken. Let’s slow down together, one small thought at a time.
+            </p>
+          </div>
+
+          <div class="typing-indicator">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="chat-input-row">
+          <input
+            type="text"
+            id="chatInput"
+            placeholder="Type your feelings… (dummy for now, we’ll link backend later)"
+          />
+          <button class="primary-btn small">Send</button>
+        </div>
+      </div>
+
+      <!-- ===== Overthinking Panel ===== -->
+      <div class="chat-right">
+        <div class="overthinking-card">
+          <h3>Stop Overthinking Button</h3>
+          <p>Tap to enter calm mode. Purely frontend animation (for now).</p>
+          <button class="primary-btn full" id="calmBtn">🫧 Calm my mind</button>
+
+          <div class="breath-visual">
+            <div class="breath-circle"></div>
+            <p class="breath-text">
+              Inhale for 4… hold for 4… exhale for 4…
+            </p>
+          </div>
+        </div>
+
+        <div class="mini-report">
+          <h3>Daily Feelings Snapshot (UI demo)</h3>
+          <ul>
+            <li>Stress: <span class="chip chip-high">High</span></li>
+            <li>Heart: <span class="chip chip-tender">Tender</span></li>
+            <li>Clarity: <span class="chip chip-low">Low</span></li>
+          </ul>
+          <p class="mini-note">
+            Later, this will be connected to real mood tracking & wisdom engine.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AVATAR SECTION ================= -->
+  <section id="avatar-section" class="avatar-section">
+    <div class="section-header">
+      <h2>Choose your companion</h2>
+      <p>Premium idea: LIA & RAY – soft, safe, emotionally intelligent companions.</p>
+    </div>
+
+    <div class="avatar-grid">
+      <div class="avatar-card lia">
+        <div class="avatar-aura">
+          <div class="avatar-circle">L</div>
+        </div>
+        <h3>LIA</h3>
+        <p class="avatar-role">Soft, calming listener</p>
+        <p class="avatar-desc">
+          Gentle, warm, caring. Listens to your feelings like your safest friend and soft therapist.
+        </p>
+        <button class="ghost-btn full">Choose LIA (demo)</button>
+      </div>
+
+      <div class="avatar-card ray">
+        <div class="avatar-aura">
+          <div class="avatar-circle">R</div>
+        </div>
+        <h3>RAY</h3>
+        <p class="avatar-role">Gentle, grounding guide</p>
+        <p class="avatar-desc">
+          Steady, emotionally aware presence. Helps you feel protected, seen and supported.
+        </p>
+        <button class="ghost-btn full">Choose RAY (demo)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>YANA – You Are Not Alone. Built with kindness, for overthinkers and soft hearts.</p>
+    <p class="footer-note">Frontend demo • No real data sent • Backend will come later ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
